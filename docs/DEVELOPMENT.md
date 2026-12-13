@@ -3,7 +3,7 @@
 ## Setup
 
 ```bash
-git clone git@github.com:YTTHEMIGHTY/create-dsa-lab.git
+git clone git@github.com:yashvardhan-thanvi/create-dsa-lab.git
 cd create-dsa-lab
 npm install
 npm test
@@ -102,7 +102,7 @@ npm run release
 *The script will ask you for the bump type (patch, minor, major), migrate your `unreleased.md` notes to a timestamped file, bump your version, tag the commit, and push it to GitHub automatically!*
 
 #### 4. Trigger NPM Publish (GitHub)
-- Go to [Releases on GitHub](https://github.com/YTTHEMIGHTY/create-dsa-lab/releases)
+- Go to [Releases on GitHub](https://github.com/yashvardhan-thanvi/create-dsa-lab/releases)
 - Click **Draft a new release**
 - Select the `vX.Y.Z` tag that our script just pushed.
 - Publish! The `publish.yml` GitHub Action will automatically grab the new tagged code and blast it to NPM.

@@ -16,8 +16,8 @@ If you discover a security vulnerability in `create-dsa-lab`, please report it r
 
 Instead, please use one of these channels:
 
-1. **GitHub Security Advisories** — [Report a vulnerability](https://github.com/YTTHEMIGHTY/create-dsa-lab/security/advisories/new) (preferred)
-2. **GitHub Discussions** — Send a private message via [Discussions](https://github.com/YTTHEMIGHTY/create-dsa-lab/discussions)
+1. **GitHub Security Advisories** — [Report a vulnerability](https://github.com/yashvardhan-thanvi/create-dsa-lab/security/advisories/new) (preferred)
+2. **GitHub Discussions** — Send a private message via [Discussions](https://github.com/yashvardhan-thanvi/create-dsa-lab/discussions)
 
 ### What to include
 
