@@ -178,8 +178,8 @@ All template scripts have a `// @version X.Y.Z` comment on line 1. Update this w
 
 ## Questions?
 
-- 💬 [Start a discussion](https://github.com/YTTHEMIGHTY/create-dsa-lab/discussions)
-- 🐛 [Report a bug](https://github.com/YTTHEMIGHTY/create-dsa-lab/issues/new?template=bug_report.md)
-- 💡 [Request a feature](https://github.com/YTTHEMIGHTY/create-dsa-lab/issues/new?template=feature_request.md)
+- 💬 [Start a discussion](https://github.com/yashvardhan-thanvi/create-dsa-lab/discussions)
+- 🐛 [Report a bug](https://github.com/yashvardhan-thanvi/create-dsa-lab/issues/new?template=bug_report.md)
+- 💡 [Request a feature](https://github.com/yashvardhan-thanvi/create-dsa-lab/issues/new?template=feature_request.md)
 
 Thank you for helping make DSA practice better for everyone! 🚀

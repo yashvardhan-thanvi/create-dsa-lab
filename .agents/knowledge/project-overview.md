@@ -7,7 +7,7 @@
 `create-dsa-lab` is an **npm CLI package** that scaffolds a zero-config, test-driven DSA (Data Structures & Algorithms) practice laboratory. Users run `npx create-dsa-lab my-lab` and get a complete project with an interactive dashboard, test runner, benchmarker, and notes server.
 
 **npm package:** https://www.npmjs.com/package/create-dsa-lab
-**Repository:** https://github.com/YTTHEMIGHTY/create-dsa-lab
+**Repository:** https://github.com/yashvardhan-thanvi/create-dsa-lab
 
 ## Two-Repo Strategy
 
@@ -154,7 +154,7 @@ Config uses deep-merge defaults — missing fields get sensible fallbacks.
 
 ## Test Suite
 
-| Test File | What It Tests |
+| Test File | What it tests |
 |:--|:--|
 | `cli.test.js` | E2E scaffolding, file structure, sample problem, --dry-run flag |
 | `config.test.js` | Config loading, deep merge, defaults |

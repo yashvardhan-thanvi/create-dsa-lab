@@ -29,11 +29,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YTTHEMIGHTY/create-dsa-lab.git"
+    "url": "git+https://github.com/yashvardhan-thanvi/create-dsa-lab.git"
   },
-  "homepage": "https://github.com/YTTHEMIGHTY/create-dsa-lab#readme",
+  "homepage": "https://github.com/yashvardhan-thanvi/create-dsa-lab#readme",
   "bugs": {
-    "url": "https://github.com/YTTHEMIGHTY/create-dsa-lab/issues"
+    "url": "https://github.com/yashvardhan-thanvi/create-dsa-lab/issues"
   },
   "dependencies": {
     "commander": "^13.1.0",

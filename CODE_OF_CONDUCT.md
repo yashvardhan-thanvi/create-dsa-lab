@@ -46,7 +46,7 @@ an individual is officially representing the community in public spaces.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported by opening a **private issue** or contacting the maintainers through
-[GitHub Discussions](https://github.com/YTTHEMIGHTY/create-dsa-lab/discussions).
+[GitHub Discussions](https://github.com/yashvardhan-thanvi/create-dsa-lab/discussions).
 
 All complaints will be reviewed and investigated promptly and fairly.
 Community leaders are obligated to respect the privacy and security of the

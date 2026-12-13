@@ -13,7 +13,7 @@
   <a href="https://www.npmjs.com/package/create-dsa-lab"><img src="https://img.shields.io/npm/v/create-dsa-lab.svg?style=flat-square&color=cb3837" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/create-dsa-lab"><img src="https://img.shields.io/npm/dm/create-dsa-lab.svg?style=flat-square&color=blue" alt="npm downloads"></a>
   <a href="LICENSE"><img src="https://img.shields.io/npm/l/create-dsa-lab.svg?style=flat-square" alt="license"></a>
-  <a href="https://github.com/YTTHEMIGHTY/create-dsa-lab/actions"><img src="https://img.shields.io/github/actions/workflow/status/YTTHEMIGHTY/create-dsa-lab/test.yml?style=flat-square&label=tests" alt="tests"></a>
+  <a href="https://github.com/yashvardhan-thanvi/create-dsa-lab/actions"><img src="https://img.shields.io/github/actions/workflow/status/yashvardhan-thanvi/create-dsa-lab/test.yml?style=flat-square&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/node/v/create-dsa-lab.svg?style=flat-square" alt="node version">
 </p>
 
@@ -200,7 +200,7 @@ We're building this in the open. Here's what's coming:
 - [ ] LeetCode problem auto-importer (fetch title, difficulty, tags)
 - [ ] VS Code extension for inline benchmarking
 
-Have an idea? [Open a discussion →](https://github.com/YTTHEMIGHTY/create-dsa-lab/discussions)
+Have an idea? [Open a discussion →](https://github.com/yashvardhan-thanvi/create-dsa-lab/discussions)
 
 ---
 
@@ -213,8 +213,8 @@ We love contributions! Check the [Contributing Guide](CONTRIBUTING.md) for:
 - PR process
 
 Quick links:
-- 🐛 [Report a bug](https://github.com/YTTHEMIGHTY/create-dsa-lab/issues/new?template=bug_report.md)
-- 💡 [Request a feature](https://github.com/YTTHEMIGHTY/create-dsa-lab/issues/new?template=feature_request.md)
+- 🐛 [Report a bug](https://github.com/yashvardhan-thanvi/create-dsa-lab/issues/new?template=bug_report.md)
+- 💡 [Request a feature](https://github.com/yashvardhan-thanvi/create-dsa-lab/issues/new?template=feature_request.md)
 - 📖 [Read the docs](docs/)
 
 ---
@@ -225,7 +225,7 @@ Built something with `create-dsa-lab`? Add yourself:
 
 | Lab | Author | Focus |
 | :--- | :--- | :--- |
-| [daily-dsa](https://github.com/YTTHEMIGHTY/daily-dsa) | @YTTHEMIGHTY | Full DSA curriculum (90+ problems) |
+| [daily-dsa](https://github.com/yashvardhan-thanvi/daily-dsa) | @yashvardhan-thanvi | Full DSA curriculum (90+ problems) |
 | *Your lab here* | *You* | *Open a PR!* |
 
 ---
